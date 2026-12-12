@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Solomon Mwakisha</h1>
 <h3 align="center">I am currently an IT University student in Kenya aspiring to be a Cybersecurity Analyst</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=shakimwa" alt="shakimwa" /></a> </p>
-
 - 🔭 I’m currently working on **Building my Tech skills**
 
 - 🌱 I’m currently learning **Information Technology and Cybersecurity**
